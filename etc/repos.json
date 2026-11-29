@@ -216,6 +216,7 @@
       , "fetch": "https://gitweb.git.savannah.gnu.org/gitweb/?p=config.git;a=snapshot;h=3d5db9ebe8607382d17d60faf8853c944fc5f353;sf=tgz"
       , "sha256": "b9974284ff6f9e285c8c57f57a9b0726f48576c61edc2e94a71815198fda0827"
       , "subdir": "config-3d5db9e"
+      , "mirrors": ["http://www.linta.de/distfiles/snapshots/config-3d5db9ebe8607382d17d60faf8853c944fc5f353.tgz"]
       }
     , "target_root": "imports"
     , "target_file_name": "files.TARGETS"
